@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AWS Step Functions is a serverless orchestration service that lets you coordinate distributed applications and microservices using visual workflows, integrating with AWS services and supporting error handling and retries.
+AWS Step Functions is a serverless workflow orchestration service from Amazon Web Services that lets developers coordinate AWS Lambda functions, microservices and other AWS services as state machines defined in the Amazon States Language. It offers Standard and Express workflows, a visual Workflow Studio, built-in error handling, retries, parallel and Map states, and callback patterns, and is managed through the Step Functions JSON API at regional states endpoints.
 
-**Areas:** AWS · iPaaS · Orchestration · Serverless
+**Areas:** Amazon Web Services · iPaaS · Orchestration · Serverless · Workflows · State Machines
 
 ## AWS Step Functions on APIs.io
 
@@ -92,38 +92,38 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Aws Step Functions Agentic Access](https://apis.io/agentic-access/aws-step-functions/aws-step-functions-agentic-access/)
+- [AWS Step Functions Agentic Access](https://apis.io/agentic-access/aws-step-functions/aws-step-functions-agentic-access/)
 
-#### JSON Schema (173)
+#### JSON Schema (204)
 
 The data models the API reads and writes.
 
-- [ActivityDoesNotExist](https://apis.io/schemas/aws-step-functions/step-functions-activitydoesnotexist/)
-- [ActivityFailedEventDetails](https://apis.io/schemas/aws-step-functions/step-functions-activityfailedeventdetails/)
-- [ActivityLimitExceeded](https://apis.io/schemas/aws-step-functions/step-functions-activitylimitexceeded/)
-- [ActivityList](https://apis.io/schemas/aws-step-functions/step-functions-activitylist/)
-- [ActivityListItem](https://apis.io/schemas/aws-step-functions/step-functions-activitylistitem/)
-- [ActivityScheduledEventDetails](https://apis.io/schemas/aws-step-functions/step-functions-activityscheduledeventdetails/)
-- [ActivityScheduleFailedEventDetails](https://apis.io/schemas/aws-step-functions/step-functions-activityschedulefailedeventdetails/)
-- [ActivityStartedEventDetails](https://apis.io/schemas/aws-step-functions/step-functions-activitystartedeventdetails/)
-- [ActivitySucceededEventDetails](https://apis.io/schemas/aws-step-functions/step-functions-activitysucceededeventdetails/)
-- [ActivityTimedOutEventDetails](https://apis.io/schemas/aws-step-functions/step-functions-activitytimedouteventdetails/)
-- [ActivityWorkerLimitExceeded](https://apis.io/schemas/aws-step-functions/step-functions-activityworkerlimitexceeded/)
-- [Arn](https://apis.io/schemas/aws-step-functions/step-functions-arn/)
-- [BilledDuration](https://apis.io/schemas/aws-step-functions/step-functions-billedduration/)
-- [BilledMemoryUsed](https://apis.io/schemas/aws-step-functions/step-functions-billedmemoryused/)
-- [BillingDetails](https://apis.io/schemas/aws-step-functions/step-functions-billingdetails/)
-- [CloudWatchEventsExecutionDataDetails](https://apis.io/schemas/aws-step-functions/step-functions-cloudwatcheventsexecutiondatadetails/)
-- [CloudWatchLogsLogGroup](https://apis.io/schemas/aws-step-functions/step-functions-cloudwatchlogsloggroup/)
-- [ConnectorParameters](https://apis.io/schemas/aws-step-functions/step-functions-connectorparameters/)
-- [CreateActivityInput](https://apis.io/schemas/aws-step-functions/step-functions-createactivityinput/)
-- [CreateActivityOutput](https://apis.io/schemas/aws-step-functions/step-functions-createactivityoutput/)
-- [CreateStateMachineInput](https://apis.io/schemas/aws-step-functions/step-functions-createstatemachineinput/)
-- [CreateStateMachineOutput](https://apis.io/schemas/aws-step-functions/step-functions-createstatemachineoutput/)
-- [Definition](https://apis.io/schemas/aws-step-functions/step-functions-definition/)
-- [DeleteActivityInput](https://apis.io/schemas/aws-step-functions/step-functions-deleteactivityinput/)
-- [DeleteActivityOutput](https://apis.io/schemas/aws-step-functions/step-functions-deleteactivityoutput/)
-- …and 148 more published on APIs.io
+- [CreateStateMachineAliasInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-create-state-machine-alias-input/)
+- [CreateStateMachineAliasOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-create-state-machine-alias-output/)
+- [CreateStateMachineInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-create-state-machine-input/)
+- [DeleteStateMachineAliasInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-delete-state-machine-alias-input/)
+- [DeleteStateMachineAliasOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-delete-state-machine-alias-output/)
+- [DeleteStateMachineVersionInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-delete-state-machine-version-input/)
+- [DeleteStateMachineVersionOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-delete-state-machine-version-output/)
+- [DescribeExecutionOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-describe-execution-output/)
+- [DescribeStateMachineAliasInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-describe-state-machine-alias-input/)
+- [DescribeStateMachineAliasOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-describe-state-machine-alias-output/)
+- [DescribeStateMachineForExecutionOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-describe-state-machine-for-execution-output/)
+- [DescribeStateMachineInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-describe-state-machine-input/)
+- [DescribeStateMachineOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-describe-state-machine-output/)
+- [ListExecutionsInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-list-executions-input/)
+- [ListStateMachineAliasesInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-list-state-machine-aliases-input/)
+- [ListStateMachineAliasesOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-list-state-machine-aliases-output/)
+- [ListStateMachineVersionsInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-list-state-machine-versions-input/)
+- [ListStateMachineVersionsOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-list-state-machine-versions-output/)
+- [ListStateMachinesInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-list-state-machines-input/)
+- [PublishStateMachineVersionInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-publish-state-machine-version-input/)
+- [PublishStateMachineVersionOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-publish-state-machine-version-output/)
+- [RedriveExecutionInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-redrive-execution-input/)
+- [StartExecutionInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-start-execution-input/)
+- [StartSyncExecutionOutput](https://apis.io/schemas/aws-step-functions/aws-step-functions-start-sync-execution-output/)
+- [TestStateInput](https://apis.io/schemas/aws-step-functions/aws-step-functions-test-state-input/)
+- …and 179 more published on APIs.io
 
 #### JSON Structure (173)
 
@@ -230,39 +230,54 @@ Postman and Open Collection request collections.
 - [AWS Step Functions #X Amz Target=AWSStepFunctions.CreateActivity #X Amz Target=AWSStepFunctions.CreateActivity #X Amz Target=AWSStepFunctions.UntagResource API](https://apis.io/collections/aws-step-functions/open-aws-step-functions-x-amz-target-awsstepfunctions-untagresource-api/)
 - …and 28 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [AWS Step Functions Aws Step Functions Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-aws-step-functions-api-phrasing-overlay/)
+- [AWS Step Functions Aws Step Functions X Amz Target Awsstepfunctions Createstat Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-aws-step-functions-x-amz-target-awsstepfunctions-createstat-api-phrasing-overlay/)
+- [AWS Step Functions Aws Step Functions X Amz Target Awsstepfunctions Deletestat Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-aws-step-functions-x-amz-target-awsstepfunctions-deletestat-api-phrasing-overlay/)
+- [AWS Step Functions Aws Step Functions X Amz Target Awsstepfunctions Describest Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-aws-step-functions-x-amz-target-awsstepfunctions-describest-api-phrasing-overlay/)
+- [AWS Step Functions Aws Step Functions X Amz Target Awsstepfunctions Liststatem Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-aws-step-functions-x-amz-target-awsstepfunctions-liststatem-api-phrasing-overlay/)
+- [AWS Step Functions Aws Step Functions X Amz Target Awsstepfunctions Publishsta Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-aws-step-functions-x-amz-target-awsstepfunctions-publishsta-api-phrasing-overlay/)
+- [AWS Step Functions Aws Step Functions X Amz Target Awsstepfunctions Updatestat Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-aws-step-functions-x-amz-target-awsstepfunctions-updatestat-api-phrasing-overlay/)
+- [AWS Step Functions Operations Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-operations-api-phrasing-overlay/)
+- [AWS Step Functions State Machines Api Phrasing Overlay](https://apis.io/overlays/aws-step-functions/aws-step-functions-state-machines-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [AWS Step Functions — jsonschema rules](https://apis.io/rules/aws-step-functions/aws-step-functions-jsonschema-spectral-rules/)
+- [AWS Step Functions API Rules](https://apis.io/rules/aws-step-functions/aws-step-functions-rules/)
 - [AWS Step Functions API Rules](https://apis.io/rules/aws-step-functions/aws-step-functions-spectral-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aws Step Functions Authentication](https://apis.io/security/aws-step-functions/aws-step-functions-authentication/)
-- [Aws Step Functions Domain Security](https://apis.io/security/aws-step-functions/aws-step-functions-domain-security/)
-- [Aws Step Functions Trust Center](https://apis.io/security/aws-step-functions/aws-step-functions-trust-center/)
-- [Aws Step Functions Vulnerability Disclosure](https://apis.io/security/aws-step-functions/aws-step-functions-vulnerability-disclosure/)
+- [AWS Step Functions Authentication](https://apis.io/security/aws-step-functions/aws-step-functions-authentication/)
+- [AWS Step Functions Domain Security](https://apis.io/security/aws-step-functions/aws-step-functions-domain-security/)
+- [AWS Step Functions Trust Center](https://apis.io/security/aws-step-functions/aws-step-functions-trust-center/)
+- [AWS Step Functions Vulnerability Disclosure](https://apis.io/security/aws-step-functions/aws-step-functions-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Aws Step Functions Plans Pricing](https://apis.io/plans/aws-step-functions/aws-step-functions-plans-pricing/)
+- [AWS Step Functions Plans Pricing](https://apis.io/plans/aws-step-functions/aws-step-functions-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aws Step Functions Rate Limits](https://apis.io/rate-limits/aws-step-functions/aws-step-functions-rate-limits/)
+- [AWS Step Functions Rate Limits](https://apis.io/rate-limits/aws-step-functions/aws-step-functions-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Aws Step Functions Finops](https://apis.io/finops/aws-step-functions/aws-step-functions-finops/)
+- [AWS Step Functions Finops](https://apis.io/finops/aws-step-functions/aws-step-functions-finops/)
 
 ## Where to find this API
 
@@ -270,42 +285,48 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://aws.amazon.com/step-functions/)
 - [Documentation](https://docs.aws.amazon.com/step-functions/)
+- [Getting started](https://aws.amazon.com/step-functions/getting-started/)
+- [API reference](https://docs.aws.amazon.com/step-functions/latest/apireference/Welcome.html)
 - [Pricing](https://aws.amazon.com/step-functions/pricing/)
+- [Sign up](https://signin.aws.amazon.com/signup?request_type=builderId)
 - [Support](https://aws.amazon.com/premiumsupport/)
-- [Changelog](https://aws.amazon.com/releasenotes/aws-step-functions/)
+- [Changelog](https://docs.aws.amazon.com/step-functions/latest/dg/document-history.html)
 - [Blog](https://aws.amazon.com/blogs/compute/category/application-services/aws-step-functions/)
+- [Security](https://aws.amazon.com/security/?nc2=h_dsc_aa_sec)
+- [Compliance](https://aws.amazon.com/compliance/)
 - [Terms of service](https://aws.amazon.com/service-terms/)
 - [Privacy policy](https://aws.amazon.com/privacy/)
+- [GitHub](https://github.com/aws)
 - [Status](https://health.aws.amazon.com/health/status)
 
 ## API Evangelist rating
 
-**Kin Score 51.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 77.2** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 62.4 |
-| Contract governance | 27.3 |
-| Operational transparency | 34.2 |
-| Developer ergonomics | 48.8 |
-| Access clarity | 47.4 |
+| Discoverability | 88.3 |
+| Contract quality | 75.8 |
+| Contract governance | 31.8 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 81.5 |
+| Access clarity | 97.9 |
 
-**Agent readiness 30.2** — agent-ready
+**Agent readiness 36.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | verified |
-| Rate Limit Signal | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -316,6 +337,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
